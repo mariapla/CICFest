@@ -1,0 +1,7 @@
+# Material intern: el dossier no s'ha de publicar mai
+referencias/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

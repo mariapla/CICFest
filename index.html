@@ -1,206 +1,477 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ca">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CIC FEST 2027 · Barcelona · 06.05.2027</title>
+    <meta name="description" content="CIC FEST 2027, 3a edició. Festival de disseny, creativitat i tecnologia de CIC Cicles Formatius a Barcelona. Inspiració al DAY, networking al NIGHT. Data prevista: 06.05.2027.">
+    <meta name="theme-color" content="#111211">
+    <link rel="canonical" href="https://cicfest.cat/">
+
+    <!-- Open Graph / xarxes -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ca_ES">
+    <meta property="og:site_name" content="CIC FEST">
+    <meta property="og:title" content="CIC FEST 2027 · Barcelona · 06.05.2027">
+    <meta property="og:description" content="No és només un festival. Inspiració al DAY, networking al NIGHT. 3a edició · Data prevista.">
+    <meta property="og:url" content="https://cicfest.cat/">
+    <meta property="og:image" content="https://cicfest.cat/img/og-cicfest-2027.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="CIC FEST 2027 amb el patito punk del festival">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="img/CIC_CICLES_FAVICON.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Space+Mono:wght@400;700&display=swap">
+    <link rel="preload" as="image" href="img/patitos/patito-punk.webp" type="image/webp">
     <link rel="stylesheet" href="estilos.css">
-    <link rel="shortcut icon" href="img/CIC_CICLES_FAVICON.png" type="image/x-icon">
-    <title>CIC Fest</title>
+    <script>document.documentElement.classList.add('js');</script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "CIC FEST 2027",
+        "description": "Festival de disseny, creativitat i tecnologia. 3a edició. Data prevista, pendent de confirmació.",
+        "startDate": "2027-05-06",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": { "@type": "Place", "name": "Barcelona", "address": "Barcelona" },
+        "organizer": { "@type": "Organization", "name": "CIC Cicles Formatius", "email": "hola@cicfest.cat" },
+        "image": "https://cicfest.cat/img/og-cicfest-2027.jpg"
+    }
+    </script>
 </head>
 
 <body>
-    <header class="topbar">
-        <div class="container topbar-inner">
-            <div class="brand">
-                <span class="brand-date" data-edit="festival.date">7.5.26</span>
-                <span class="brand-title" data-edit="festival.title">CIC FEST 2026</span>
-            </div>
-            <nav class="nav">
-                <a href="#about">About</a>
-                <a href="#day">Day</a>
-                <a href="#night">Night</a>
-                <a href="#artists">Artistes</a>
-            </nav>
-        </div>
+    <a class="skip" href="#manifest">Salta al contingut</a>
+
+    <!-- ============ NAV ============ -->
+    <header class="topbar" data-topbar>
+        <a class="topbar__brand" href="#inici" aria-label="CIC FEST 2027, inici">CIC FEST<span>/27</span></a>
+
+        <button class="topbar__toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+            <span class="topbar__toggle-label">Menú</span>
+            <span class="topbar__toggle-bars" aria-hidden="true"></span>
+        </button>
+
+        <nav class="menu" id="menu" aria-label="Seccions">
+            <ol class="menu__list">
+                <li><a href="#manifest"><span>02</span>Manifest</a></li>
+                <li><a href="#aftermovie"><span>03</span>Aftermovie</a></li>
+                <li><a href="#day"><span>04</span>Day</a></li>
+                <li><a href="#night"><span>05</span>Night</a></li>
+                <li><a href="#trajectoria"><span>06</span>D’on venim</a></li>
+                <li><a href="#moments"><span>07</span>Moments</a></li>
+                <li><a href="#suma-thi"><span>08</span>Suma-t’hi</a></li>
+            </ol>
+            <a class="menu__date" href="#save-the-date">06.05.27<sup>*</sup></a>
+        </nav>
     </header>
 
-    <section class="hero">
-        <div class="poster-grid"></div>
-        <div class="shape circle-soft" data-speed="0.4" data-direction="down"></div>
-        <div class="shape circle-grid" data-speed="0.7" data-direction="up"></div>
-        <div class="shape circle-striped" data-speed="0.5" data-direction="down"></div>
+    <main>
 
-        <div class="container hero-inner">
-            <div class="hero-main reveal">
-                <!-- <p class="hero-subclaim">
-                    Inspiració al DAY | Networking al NIGHT
-                </p> -->
+        <!-- ============ 01 / HERO ============ -->
+        <section class="hero" id="inici" aria-labelledby="hero-title">
+            <div class="hero__dots" aria-hidden="true"></div>
 
-                <div class="hero-lockup">
-                    <div class="hero-date-vertical" data-edit="festival.date">7.5.26</div>
-                    <div>
-                        <h1 class="hero-title" data-edit="festival.title">CIC FEST</h1>
-                        <p class="hero-claim" data-edit="festival.heroClaim">
+            <div class="hero__inner">
+                <p class="tag tag--light hero__tag">// 01 — Dossier obert</p>
 
-                        </p>
-                    </div>
+                <h1 class="hero__title" id="hero-title">
+                    <span class="hero__line">CIC</span>
+                    <span class="hero__line hero__line--accent">FEST</span>
+                    <span class="hero__line hero__line--year">2027</span>
+                </h1>
+
+                <div class="hero__meta">
+                    <p class="hero__date">Barcelona · <time datetime="2027-05-06">06.05.2027</time><sup>*</sup></p>
+                    <p class="hero__edition">3a edició · <span>*Data prevista</span></p>
                 </div>
 
-                <div class="cta-row">
-                    <a class="button day" data-link="festival.eventbrite.day" href="#" target="_blank"
-                        rel="noreferrer">Reserva al Day</a>
-                    <a class="button outline" data-link="festival.eventbrite.night" href="#" target="_blank"
-                        rel="noreferrer">Reserva al Night</a>
+                <div class="hero__claims">
+                    <p class="strip strip--lime hero__claim hero__claim--day">Inspiració<br>al DAY.</p>
+                    <p class="strip strip--yellow hero__claim hero__claim--night">Networking<br>al NIGHT.</p>
                 </div>
+
+                <div class="hero__ducks" aria-hidden="true">
+                    <img class="duck duck--hero-main" data-depth="18" src="img/patitos/patito-punk.webp" alt="" width="640" height="640">
+                    <img class="duck duck--hero-side" data-depth="-28" src="img/patitos/patito-gafas.webp" alt="" width="640" height="640">
+                    <img class="duck duck--hero-mini" data-depth="40" src="img/patitos/llampec.webp" alt="" width="37" height="52">
+                </div>
+
+                <figure class="hero__logo sticker" aria-hidden="true">
+                    <span class="tape tape--yellow"></span>
+                    <img src="img/logo/cic-cicles-formatius.webp" alt="" width="700" height="406">
+                </figure>
             </div>
 
-            <div class="hero-main reveal" data-speed="0.1" data-direction="down">
-                <article class="info-box">
-                    <p class="eyebrow" style="color: var(--day-bg)">CIC Fest Day</p>
-                    <h2>Talks + Workshops</h2>
-                    <p>
-                        Obert a estudiants no universitaris d’art i disseny, amb quatre xerrades i quatre tallers
-                        pràctics. Consulta el lineup per veure’n els participants.
-                    </p>
-                </article>
+            <div class="marquee" aria-hidden="true">
+                <div class="marquee__track">
+                    <span>CIC FEST 2027</span><span>Barcelona</span><span>06.05.2027</span><span>Inspiració al DAY</span><span>Networking al NIGHT</span><span>Fem soroll</span><span>Fem xarxa</span>
+                    <span>CIC FEST 2027</span><span>Barcelona</span><span>06.05.2027</span><span>Inspiració al DAY</span><span>Networking al NIGHT</span><span>Fem soroll</span><span>Fem xarxa</span>
+                </div>
+            </div>
+        </section>
 
-                <article class="info-box">
-                    <p class="eyebrow" style="color: var(--night-ink)">CIC Fest Night</p>
-                    <h2>Portfolio Night</h2>
-                    <p>
-                        Obert a estudiants universitaris d’art i disseny, amb revisions de portfoli en un format speed
-                        dating amb professionals de renom.
-                    </p>
-                </article>
+        <!-- ============ 02 / MANIFEST ============ -->
+        <section class="section manifest paper" id="manifest" aria-labelledby="manifest-title">
+            <header class="section__head">
+                <p class="tag">// 02 — Manifest</p>
+                <p class="folio">02 / 10</p>
+            </header>
+
+            <h2 class="manifest__title display" id="manifest-title">
+                <span class="rv">No és</span>
+                <span class="rv">només</span>
+                <span class="rv"><mark class="strip strip--yellow">un festival.</mark></span>
+            </h2>
+
+            <div class="manifest__body">
+                <p class="manifest__lead rv">És un punt de trobada entre talent emergent, indústria creativa i idees que passen fora de l’aula.</p>
+                <p class="manifest__text rv">El CIC FEST connecta estudiants, professionals, estudis creatius i especialistes del món del disseny i la tecnologia a través de l’experimentació, l’aprenentatge i les connexions reals.</p>
+            </div>
+
+            <figure class="manifest__sticker sticker sticker--tilt-r" aria-hidden="true">
+                <span class="tape tape--cyan"></span>
+                <img src="img/patitos/patito-cresta-zoom.webp" alt="" width="600" height="712" loading="lazy">
+            </figure>
+            <img class="manifest__bolt" src="img/patitos/llampec.webp" alt="" width="37" height="52" loading="lazy" aria-hidden="true">
+            <div class="dotgrid manifest__dotgrid" aria-hidden="true"></div>
+        </section>
+
+        <!-- ============ 03 / AFTERMOVIE 2026 ============ -->
+        <!--
+            Per activar el vídeo: omple data-video-src amb la ruta del fitxer (p. ex. "video/aftermovie-2026.mp4").
+            Recomanat: MP4 H.264, 1920×1080 o 1280×720, < 25 MB. Sense src, el bloc es mostra com a portada fixa.
+        -->
+        <section class="section aftermovie" id="aftermovie" aria-labelledby="aftermovie-title">
+            <header class="section__head">
+                <p class="tag tag--light">// 03 — Aftermovie 2026</p>
+                <p class="folio">03 / 10</p>
+            </header>
+
+            <h2 class="aftermovie__title display" id="aftermovie-title">
+                <span class="rv">Això és</span>
+                <span class="rv">el <span class="hl-yellow">CIC FEST.</span></span>
+            </h2>
+
+            <div class="film rv" data-film data-video-src="" data-video-title="Aftermovie CIC FEST 2026">
+                <div class="film__frame">
+                    <picture>
+                        <source type="image/webp" srcset="img/fotos/networking-real-800.webp 800w, img/fotos/networking-real-1600.webp 1600w" sizes="(min-width: 1100px) 1000px, 92vw">
+                        <img class="film__poster" src="img/fotos/networking-real-1600.webp" alt="Assistents fent networking al pati durant el CIC FEST" width="1600" height="900" loading="lazy">
+                    </picture>
+                    <span class="film__halftone" aria-hidden="true"></span>
+
+                    <!-- Es mostra només si hi ha vídeo (JS) -->
+                    <button class="film__play" type="button" hidden data-film-play>
+                        <span class="film__play-icon" aria-hidden="true"></span>
+                        <span class="film__play-label">Play <em>aftermovie 2026</em></span>
+                    </button>
+
+                    <!-- Es mostra si encara no hi ha vídeo -->
+                    <p class="film__soon stamp" data-film-soon>Aftermovie 2026<br><strong>Pròximament</strong></p>
+                </div>
+                <span class="tape tape--cyan film__tape-a" aria-hidden="true"></span>
+                <span class="tape tape--yellow film__tape-b" aria-hidden="true"></span>
+                <img class="duck film__duck" src="img/patitos/patito-gafas-zoom.webp" alt="" width="372" height="438" loading="lazy" aria-hidden="true">
+            </div>
+
+            <p class="aftermovie__caption">REC ● 2a edició · 2026 · Barcelona</p>
+        </section>
+
+        <!-- ============ 04 / DAY ============ -->
+        <section class="section day" id="day" aria-labelledby="day-title">
+            <header class="section__head">
+                <p class="tag">// 04 — Day</p>
+                <p class="folio">04 / 10</p>
+            </header>
+
+            <div class="day__grid">
+                <div class="day__copy">
+                    <p class="kicker">// Talks + Workshops</p>
+                    <h2 class="day__title" id="day-title"><span class="strip strip--yellow">DAY</span></h2>
+                    <ul class="day__verbs display" role="list">
+                        <li class="rv">Inspirar.</li>
+                        <li class="rv">Descobrir.</li>
+                        <li class="rv">Experimentar.</li>
+                    </ul>
+                    <p class="day__text rv">Una jornada de ponències, tallers i experiències amb professionals del disseny, la creativitat i la tecnologia.</p>
+                    <p class="label label--cyan">Inspiració al DAY · Talks + Tallers</p>
+                </div>
+
+                <figure class="day__photo frame rv">
+                    <picture>
+                        <source type="image/webp" srcset="img/fotos/day-ponencia-800.webp 800w, img/fotos/day-ponencia-1600.webp 1536w" sizes="(min-width: 900px) 45vw, 92vw">
+                        <img src="img/fotos/day-ponencia-1600.webp" alt="Ponència a l’auditori durant el DAY, amb el públic assegut" width="1536" height="2048" loading="lazy">
+                    </picture>
+                    <figcaption class="label label--yellow">Ponències</figcaption>
+                </figure>
+
+                <figure class="day__photo2 frame frame--tilt-l rv">
+                    <picture>
+                        <source type="image/webp" srcset="img/fotos/tallers-collage-800.webp 800w, img/fotos/tallers-collage-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 70vw">
+                        <img src="img/fotos/tallers-collage-800.webp" alt="Una participant retalla imatges en un taller de collage" width="800" height="600" loading="lazy">
+                    </picture>
+                    <figcaption class="label label--cyan">Tallers</figcaption>
+                </figure>
+            </div>
+
+            <img class="duck day__duck" src="img/patitos/patito-duo.webp" alt="" width="640" height="640" loading="lazy" aria-hidden="true">
+        </section>
+
+        <!-- Transició DAY → NIGHT -->
+        <div class="switch" aria-hidden="true">
+            <div class="switch__band">
+                <div class="switch__track">
+                    <span>Day</span><b>→</b><span>Night</span><b>→</b><span>Day</span><b>→</b><span>Night</span><b>→</b><span>Day</span><b>→</b><span>Night</span><b>→</b>
+                    <span>Day</span><b>→</b><span>Night</span><b>→</b><span>Day</span><b>→</b><span>Night</span><b>→</b><span>Day</span><b>→</b><span>Night</span><b>→</b>
+                </div>
             </div>
         </div>
-    </section>
 
-    <section id="about" class="section">
-        <div class="container section-title reveal">
-            <div>
-                <p class="eyebrow" style="color: var(--day-bg)">About CIC Fest</p>
-                <h2></h2>
+        <!-- ============ 05 / NIGHT ============ -->
+        <section class="section night" id="night" aria-labelledby="night-title">
+            <header class="section__head">
+                <p class="tag tag--lime">// 05 — Night</p>
+                <p class="folio">05 / 10</p>
+            </header>
+
+            <div class="night__grid">
+                <figure class="night__photo frame frame--lime rv">
+                    <picture>
+                        <source type="image/webp" srcset="img/fotos/night-portfolio-800.webp 800w, img/fotos/night-portfolio-1600.webp 1600w" sizes="(min-width: 900px) 55vw, 92vw">
+                        <img src="img/fotos/night-portfolio-1600.webp" alt="Estudiants i professionals revisant portfolis a les taules del NIGHT" width="1600" height="902" loading="lazy">
+                    </picture>
+                    <figcaption class="label label--yellow">Portfolio review</figcaption>
+                </figure>
+
+                <div class="night__copy">
+                    <p class="kicker kicker--lime">// Portfolio Review</p>
+                    <h2 class="night__title" id="night-title"><span class="strip strip--lime">NIGHT</span></h2>
+                    <ul class="night__verbs display" role="list">
+                        <li class="rv">Portfolis.</li>
+                        <li class="rv">Feedback.</li>
+                        <li class="rv">Networking.</li>
+                    </ul>
+                    <p class="night__text rv">Un espai de trobada entre talent emergent i professionals del sector per compartir projectes, rebre feedback i establir connexions reals.</p>
+                    <p class="label label--yellow">Networking al NIGHT</p>
+                </div>
             </div>
-            <h2 data-edit="festival.introTitle"></h2>
 
-            <p data-edit="festival.introText1"></p>
-            <p data-edit="festival.introText2"></p>
+            <img class="duck night__duck" src="img/patitos/patito-gafas.webp" alt="" width="640" height="640" loading="lazy" aria-hidden="true">
+            <div class="night__stars" aria-hidden="true"></div>
+        </section>
+
+        <!-- ============ 06 / D’ON VENIM ============ -->
+        <section class="section origins paper" id="trajectoria" aria-labelledby="origins-title">
+            <header class="section__head">
+                <p class="tag">// 06 — D’on venim?</p>
+                <p class="folio">06 / 10</p>
+            </header>
+
+            <div class="origins__grid">
+                <h2 class="origins__title display" id="origins-title">
+                    <span class="rv">Dues edicions.</span>
+                    <span class="rv origins__title-small">I això només <mark class="strip strip--yellow">comença.</mark></span>
+                </h2>
+
+                <div class="posters">
+                    <figure class="poster poster--2025 rv">
+                        <span class="tape tape--cyan" aria-hidden="true"></span>
+                        <img src="img/carteles/cartel-2025.webp" alt="Cartell original del CIC FEST 2025, 1a edició" width="518" height="717" loading="lazy">
+                        <figcaption class="label label--black">1a edició · 2025</figcaption>
+                    </figure>
+                    <figure class="poster poster--2026 rv">
+                        <span class="tape tape--yellow" aria-hidden="true"></span>
+                        <img src="img/carteles/cartel-2026.webp" alt="Cartell original del CIC FEST 2026, 2a edició" width="900" height="1274" loading="lazy">
+                        <figcaption class="label label--black">2a edició · 2026</figcaption>
+                    </figure>
+                    <img class="duck posters__duck" src="img/patitos/patito-passamuntanyes.webp" alt="" width="146" height="136" loading="lazy" aria-hidden="true">
+                </div>
+            </div>
+        </section>
+
+        <section class="section stats" aria-labelledby="stats-title">
+            <header class="section__head">
+                <p class="tag">// 06b — Evolució / participació</p>
+                <p class="folio">06 / 10</p>
+            </header>
+
+            <h2 class="stats__title display" id="stats-title">
+                <span class="rv">Més gent.</span>
+                <span class="rv">Més xarxa.</span>
+            </h2>
+
+            <dl class="stats__list">
+                <div class="stat stat--2025 rv">
+                    <dt>Participants · 1a edició · 2025</dt>
+                    <dd><span class="stat__num" data-count="120">120</span></dd>
+                </div>
+                <div class="stat stat--2026 rv">
+                    <dt>Participants · 2a edició · 2026</dt>
+                    <dd><span class="stat__num" data-count="300">300</span></dd>
+                </div>
+                <div class="stat stat--growth rv">
+                    <dt>Creixement</dt>
+                    <dd><span class="stat__growth">+<span data-count="150">150</span>%</span></dd>
+                </div>
+            </dl>
+
+            <img class="duck stats__duck" src="img/patitos/patito-megafon.webp" alt="" width="177" height="115" loading="lazy" aria-hidden="true">
+        </section>
+
+        <!-- ============ 07 / MOMENTS QUE CONNECTEN ============ -->
+        <section class="section moments paper" id="moments" aria-labelledby="moments-title">
+            <header class="section__head">
+                <p class="tag">// 07 — Moments que connecten</p>
+                <p class="folio">07 / 10</p>
+            </header>
+
+            <h2 class="moments__title display" id="moments-title"><span class="rv">Moments</span> <span class="rv">que connecten.</span></h2>
+
+            <div class="collage">
+                <figure class="collage__item collage__item--a rv">
+                    <picture>
+                        <source type="image/webp" srcset="img/fotos/tallers-proces-800.webp 800w, img/fotos/tallers-proces-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw">
+                        <img src="img/fotos/tallers-proces-1600.webp" alt="Taula de taller plena de retalls, revistes i materials" width="1600" height="902" loading="lazy">
+                    </picture>
+                    <figcaption class="label label--yellow">Tallers + procés</figcaption>
+                </figure>
+                <figure class="collage__item collage__item--b rv">
+                    <picture>
+                        <source type="image/webp" srcset="img/fotos/ponencies-800.webp 800w, img/fotos/ponencies-1600.webp 1536w" sizes="(min-width: 900px) 25vw, 46vw">
+                        <img src="img/fotos/ponencies-800.webp" alt="Ponent a l’escenari de l’auditori davant del públic" width="800" height="1067" loading="lazy">
+                    </picture>
+                    <figcaption class="label label--lime">Ponències</figcaption>
+                </figure>
+                <figure class="collage__item collage__item--c rv">
+                    <picture>
+                        <source type="image/webp" srcset="img/fotos/portfolio-review-800.webp 800w, img/fotos/portfolio-review-1600.webp 1280w" sizes="(min-width: 900px) 25vw, 46vw">
+                        <img src="img/fotos/portfolio-review-800.webp" alt="Una professional revisa el portfoli d’una estudiant en un portàtil" width="800" height="1067" loading="lazy">
+                    </picture>
+                    <figcaption class="label label--cyan">Portfolio review</figcaption>
+                </figure>
+                <figure class="collage__item collage__item--d rv">
+                    <picture>
+                        <source type="image/webp" srcset="img/fotos/networking-real-800.webp 800w, img/fotos/networking-real-1600.webp 1600w" sizes="(min-width: 900px) 40vw, 92vw">
+                        <img src="img/fotos/networking-real-800.webp" alt="Grups de persones conversant al pati de l’escola" width="800" height="450" loading="lazy">
+                    </picture>
+                    <figcaption class="label label--cyan">Networking real</figcaption>
+                </figure>
+                <figure class="collage__item collage__item--e rv">
+                    <picture>
+                        <source type="image/webp" srcset="img/fotos/tallers-collage-800.webp 800w, img/fotos/tallers-collage-1600.webp 1600w" sizes="(min-width: 900px) 30vw, 92vw">
+                        <img src="img/fotos/tallers-collage-800.webp" alt="Una estudiant treballa amb retalls de revista en un taller" width="800" height="600" loading="lazy">
+                    </picture>
+                </figure>
+                <p class="collage__note rv" aria-hidden="true">Fotos reals.<br>Gent real.<br>Xarxa real.</p>
+                <img class="duck collage__duck" src="img/patitos/patito-cresta.webp" alt="" width="640" height="640" loading="lazy" aria-hidden="true">
+            </div>
+        </section>
+
+        <!-- ============ 08 / SUMA-T’HI ============ -->
+        <section class="section join" id="suma-thi" aria-labelledby="join-title">
+            <header class="section__head">
+                <p class="tag">// 08 — Suma-t’hi</p>
+                <p class="folio">08 / 10</p>
+            </header>
+
+            <h2 class="join__title display" id="join-title">
+                <span class="rv">El teu sector.</span>
+                <span class="rv"><mark class="strip strip--yellow">El seu futur.</mark></span>
+            </h2>
+
+            <ol class="why" role="list">
+                <li class="why__row rv"><span class="why__n">01 /</span><strong>Compartir.</strong><span>Experiència, errors, processos i ofici.</span></li>
+                <li class="why__row rv"><span class="why__n">02 /</span><strong>Descobrir.</strong><span>Talent que comença a fer-se veure.</span></li>
+                <li class="why__row rv"><span class="why__n">03 /</span><strong>Connectar.</strong><span>Una comunitat creativa en moviment.</span></li>
+            </ol>
+
+            <img class="duck join__duck" src="img/patitos/patito-caputxa.webp" alt="" width="135" height="146" loading="lazy" aria-hidden="true">
+        </section>
+
+        <section class="section offer" aria-labelledby="offer-title">
+            <header class="section__head">
+                <p class="tag tag--lime">// 08b — Com participar</p>
+                <p class="folio">08 / 10</p>
+            </header>
+
+            <h2 class="offer__title display" id="offer-title">
+                <span class="rv">Tu què</span>
+                <span class="rv hl-yellow">hi poses?</span>
+            </h2>
+
+            <ul class="offer__list" role="list">
+                <li class="offer__row rv"><strong>Talks</strong><span>Comparteix idees i experiència.</span></li>
+                <li class="offer__row rv"><strong>Tallers</strong><span>Porta el procés a les mans.</span></li>
+                <li class="offer__row rv"><strong>Reviews</strong><span>Dona feedback directe.</span></li>
+                <li class="offer__row rv"><strong>Aliances</strong><span>Impulsa el projecte i la comunitat.</span></li>
+            </ul>
+
+            <div class="cta rv">
+                <p class="cta__text">Vols formar part del CIC FEST 2027? Escriu-nos.</p>
+                <a class="cta__button" href="mailto:hola@cicfest.cat?subject=CIC%20FEST%202027%20%C2%B7%20Vull%20sumar-m%27hi">
+                    <span class="cta__label">hola@cicfest.cat</span>
+                    <span class="cta__arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+
+            <img class="duck offer__duck" src="img/patitos/patito-barret.webp" alt="" width="184" height="74" loading="lazy" aria-hidden="true">
+        </section>
+
+        <!--
+            MÒDULS FUTURS (afegir aquí quan estiguin confirmats):
+            - <section id="convidats">  Convidats 2027
+            - <section id="programa">   Programació i horaris
+            - <section id="inscripcions"> Inscripcions DAY / NIGHT
+            - <section id="patrocinadors"> Patrocinadors i aliances
+            Cada mòdul pot fer servir .section + .section__head + .tag + .folio per mantenir el sistema.
+        -->
+
+        <!-- ============ 09 / SAVE THE DATE ============ -->
+        <section class="section std" id="save-the-date" aria-labelledby="std-title">
+            <header class="section__head">
+                <p class="tag">// 09 — Pròxima edició</p>
+                <p class="folio">09 / 10</p>
+            </header>
+
+            <h2 class="std__title display" id="std-title"><span class="rv">Save</span> <span class="rv">the date</span></h2>
+
+            <p class="std__date rv"><time datetime="2027-05-06">06.05.2027</time><sup>*</sup></p>
+            <p class="std__city rv">Barcelona</p>
+
+            <p class="std__claim display rv">Fem soroll.<br>Fem xarxa.</p>
+            <p class="std__soon rv">Pròximament, més novetats.</p>
+            <p class="std__note">*Data prevista · pendent de confirmació</p>
+
+            <img class="duck std__duck" src="img/patitos/patito-megafon.webp" alt="" width="177" height="115" loading="lazy" aria-hidden="true">
+            <img class="duck std__duck2" src="img/patitos/patito-cresta-zoom-mini.webp" alt="" width="327" height="417" loading="lazy" aria-hidden="true">
+        </section>
+    </main>
+
+    <!-- ============ 10 / FOOTER ============ -->
+    <footer class="footer" aria-labelledby="footer-title">
+        <div class="footer__top">
+            <h2 class="footer__title" id="footer-title">Ens veiem<br>al <span class="hl-yellow">CIC FEST?</span></h2>
+            <ul class="footer__links" role="list">
+                <li><a href="mailto:hola@cicfest.cat">hola@cicfest.cat</a></li>
+                <li><a href="https://cicfest.cat/">cicfest.cat</a></li>
+            </ul>
         </div>
-    </section>
 
-    <section id="day" class="split">
-        <div class="split-visual day-pattern" data-speed="0.12"></div>
-        <div class="split-copy">
-            <div class="split-copy-inner reveal">
-                <p class="eyebrow" style="color: var(--day-bg)">DAY</p>
-                <h2 style="color: var(--day-bg)">Inspiració</h2>
-                <p>
-                    Quatre xerrades y quatre tallers per a estudiants no universitaris d'art i disseny. Un dia per descobrir pràctiques, preguntes, eines i noves maneres de fer.
-                </p>
-
-                <div class="stats">
-                    <div class="stat">
-                        <div class="stat-label">Talks</div>
-                        <div class="stat-value" style="color: var(--day-bg)">4</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-label">Workshops</div>
-                        <div class="stat-value" style="color: var(--day-bg)">4</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-label">Públic</div>
-                        <div class="stat-value">Estudiants no universitaris</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-label">Reserva</div>
-                        <div class="stat-value">Gratuïta</div>
-                    </div>
-                </div>
-
-                <div class="cta-row">
-                    <a class="button day" data-link="festival.eventbrite.day" href="#" target="_blank"
-                        rel="noreferrer">Reserva al DAY</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="night" class="split">
-        <div class="split-copy">
-            <div class="split-copy-inner reveal hero-night-title">
-                <p class="eyebrow" style="color: var(--night-ink)">NIGHT</p>
-                <h2 style="color: var(--night-ink)">Networking</h2>
-                <p>
-                    Una Portfolio Night oberta a estudiants universitaris d’art i disseny, pensada per connectar el talent emergent amb el món professional a Barcelona.
-                </p>
-
-                <div class="stats">
-                    <div class="stat">
-                        <div class="stat-label">Format</div>
-                        <div class="stat-value" style="color: var(--night-ink)">Portfolio Night</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-label">Públic</div>
-                        <div class="stat-value">Estudiants universitaris</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-label">Mentors</div>
-                        <div class="stat-value" style="color: var(--day-bg)">Estudis de renom</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-label">Reserva</div>
-                        <div class="stat-value">Gratuïta</div>
-                    </div>
-                </div>
-
-                <div class="cta-row">
-                    <a class="button night" data-link="festival.eventbrite.night" href="#" target="_blank"
-                        rel="noreferrer">Reserva al NIGHT</a>
-                </div>
-            </div>
-        </div>
-        <div class="split-visual night-pattern" data-speed="0.12"></div>
-    </section>
-
-    <section id="artists" class="section">
-        <div class="container">
-            <div class="lineup-header reveal">
-                <div>
-                    <p class="eyebrow" style="color: var(--day-bg)">Artistes & Sessions</p>
-                    <h2>Coneix els artistes, ponents i professionals que formen el CIC Fest 2026.</h2>
-                </div>
-                
-            </div>
-
-            <div class="reveal">
-                <h3 class="divider-title" style="color: var(--day-bg)"><span>CIC Fest Day</span></h3>
-                <div class="cards-grid" id="day-cards"></div>
-            </div>
-
-            <div class="reveal" style="margin-top: 72px">
-                <h3 class="divider-title" style="color: var(--night-ink)"><span>CIC Fest Night</span></h3>
-                <div class="cards-grid" id="night-cards"></div>
-            </div>
-        </div>
-    </section>
-
-    <footer class="footer">
-        <div class="container footer-inner">
-            <div>
-                <p class="footer-title">CIC FEST.</p>
-                <p class="footer-copy">CIC Cicles Formatius.</p>
-            </div>
-            <div class="footer-actions">
-                <a class="button outline" style="border-color: white; color: white" data-link="festival.eventbrite.day"
-                    href="#" target="_blank" rel="noreferrer">Day tickets</a>
-                <a class="button outline" style="border-color: white; color: white"
-                    data-link="festival.eventbrite.night" href="#" target="_blank" rel="noreferrer">Night tickets</a>
-            </div>
+        <div class="footer__bottom">
+            <img class="footer__logo" src="img/logo/cic-cicles-formatius.webp" alt="CIC Cicles Formatius · Coneixement i cultura" width="700" height="406" loading="lazy">
+            <p class="footer__org">Un projecte de CIC Cicles Formatius / Barcelona</p>
+            <p class="footer__folio">CIC FEST / Barcelona / 2027 <span>10 / 10</span></p>
         </div>
     </footer>
-    <script src="app.js"></script>
+
+    <script src="app.js" defer></script>
 </body>
 
 </html>
