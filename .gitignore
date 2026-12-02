@@ -5,6 +5,3 @@ referencias/
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# Vídeo temporalment fora del repo (390 MB, supera el límit de 100 MB de GitHub)
-video/
