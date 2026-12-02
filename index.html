@@ -22,7 +22,10 @@
     <meta property="og:image:alt" content="CIC FEST 2027 amb el patito punk del festival">
     <meta name="twitter:card" content="summary_large_image">
 
-    <link rel="icon" href="img/CIC_CICLES_FAVICON.png" type="image/png">
+    <link rel="icon" href="img/favicon/favicon.ico" sizes="48x48">
+    <link rel="icon" href="img/favicon/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="img/favicon/favicon-192.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="img/favicon/apple-touch-icon.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -60,13 +63,14 @@
 
         <nav class="menu" id="menu" aria-label="Seccions">
             <ol class="menu__list">
-                <li><a href="#manifest"><span>02</span>Manifest</a></li>
-                <li><a href="#aftermovie"><span>03</span>Aftermovie</a></li>
-                <li><a href="#day"><span>04</span>Day</a></li>
-                <li><a href="#night"><span>05</span>Night</a></li>
-                <li><a href="#trajectoria"><span>06</span>D’on venim</a></li>
-                <li><a href="#moments"><span>07</span>Moments</a></li>
-                <li><a href="#suma-thi"><span>08</span>Suma-t’hi</a></li>
+                <li><a href="#manifest">Manifest</a></li>
+                <li><a href="#aftermovie">Aftermovie</a></li>
+                <li><a href="#day">Day</a></li>
+                <li><a href="#night">Night</a></li>
+                <li><a href="#trajectoria">D’on venim</a></li>
+                <li><a href="#comunitat">Qui hi ha passat</a></li>
+                <li><a href="#moments">Moments</a></li>
+                <li><a href="#suma-thi">Suma-t’hi</a></li>
             </ol>
             <a class="menu__date" href="#save-the-date">06.05.27<sup>*</sup></a>
         </nav>
@@ -79,8 +83,6 @@
             <div class="hero__dots" aria-hidden="true"></div>
 
             <div class="hero__inner">
-                <p class="tag tag--light hero__tag">// 01 — Dossier obert</p>
-
                 <h1 class="hero__title" id="hero-title">
                     <span class="hero__line">CIC</span>
                     <span class="hero__line hero__line--accent">FEST</span>
@@ -119,10 +121,6 @@
 
         <!-- ============ 02 / MANIFEST ============ -->
         <section class="section manifest paper" id="manifest" aria-labelledby="manifest-title">
-            <header class="section__head">
-                <p class="tag">// 02 — Manifest</p>
-                <p class="folio">02 / 10</p>
-            </header>
 
             <h2 class="manifest__title display" id="manifest-title">
                 <span class="rv">No és</span>
@@ -145,27 +143,22 @@
 
         <!-- ============ 03 / AFTERMOVIE 2026 ============ -->
         <!--
-            Per activar el vídeo: omple data-video-src amb la ruta del fitxer (p. ex. "video/aftermovie-2026.mp4").
-            Recomanat: MP4 H.264, 1920×1080 o 1280×720, < 25 MB. Sense src, el bloc es mostra com a portada fixa.
+            Vídeo: video/aftermovie-2026.mp4 (atribut data-video-src). Sense src, es mostra la portada amb "Pròximament".
+            Format recomanat: MP4 H.264, 1080p o 720p, < 25 MB.
         -->
         <section class="section aftermovie" id="aftermovie" aria-labelledby="aftermovie-title">
-            <header class="section__head">
-                <p class="tag tag--light">// 03 — Aftermovie 2026</p>
-                <p class="folio">03 / 10</p>
-            </header>
 
             <h2 class="aftermovie__title display" id="aftermovie-title">
                 <span class="rv">Això és</span>
                 <span class="rv">el <span class="hl-yellow">CIC FEST.</span></span>
             </h2>
 
-            <div class="film rv" data-film data-video-src="" data-video-title="Aftermovie CIC FEST 2026">
+            <div class="film rv" data-film data-video-src="video/aftermovie-2026.mp4" data-video-title="Aftermovie CIC FEST 2026">
                 <div class="film__frame">
                     <picture>
                         <source type="image/webp" srcset="img/fotos/networking-real-800.webp 800w, img/fotos/networking-real-1600.webp 1600w" sizes="(min-width: 1100px) 1000px, 92vw">
                         <img class="film__poster" src="img/fotos/networking-real-1600.webp" alt="Assistents fent networking al pati durant el CIC FEST" width="1600" height="900" loading="lazy">
                     </picture>
-                    <span class="film__halftone" aria-hidden="true"></span>
 
                     <!-- Es mostra només si hi ha vídeo (JS) -->
                     <button class="film__play" type="button" hidden data-film-play>
@@ -186,10 +179,6 @@
 
         <!-- ============ 04 / DAY ============ -->
         <section class="section day" id="day" aria-labelledby="day-title">
-            <header class="section__head">
-                <p class="tag">// 04 — Day</p>
-                <p class="folio">04 / 10</p>
-            </header>
 
             <div class="day__grid">
                 <div class="day__copy">
@@ -236,10 +225,6 @@
 
         <!-- ============ 05 / NIGHT ============ -->
         <section class="section night" id="night" aria-labelledby="night-title">
-            <header class="section__head">
-                <p class="tag tag--lime">// 05 — Night</p>
-                <p class="folio">05 / 10</p>
-            </header>
 
             <div class="night__grid">
                 <figure class="night__photo frame frame--lime rv">
@@ -269,10 +254,6 @@
 
         <!-- ============ 06 / D’ON VENIM ============ -->
         <section class="section origins paper" id="trajectoria" aria-labelledby="origins-title">
-            <header class="section__head">
-                <p class="tag">// 06 — D’on venim?</p>
-                <p class="folio">06 / 10</p>
-            </header>
 
             <div class="origins__grid">
                 <h2 class="origins__title display" id="origins-title">
@@ -297,10 +278,6 @@
         </section>
 
         <section class="section stats" aria-labelledby="stats-title">
-            <header class="section__head">
-                <p class="tag">// 06b — Evolució / participació</p>
-                <p class="folio">06 / 10</p>
-            </header>
 
             <h2 class="stats__title display" id="stats-title">
                 <span class="rv">Més gent.</span>
@@ -325,12 +302,36 @@
             <img class="duck stats__duck" src="img/patitos/patito-megafon.webp" alt="" width="177" height="115" loading="lazy" aria-hidden="true">
         </section>
 
+        <!-- ============ QUI ENS HA ACOMPANYAT ============ -->
+        <section class="section crew" id="comunitat" aria-labelledby="crew-title">
+            <h2 class="crew__title display" id="crew-title">
+                <span class="rv">No fem</span>
+                <span class="rv">això sols.</span>
+            </h2>
+
+            <ul class="crew__list" aria-label="Persones i estudis que han passat pel CIC FEST">
+                <li class="rv">Riki Blanco</li>
+                <li class="rv">María Cañizares</li>
+                <li class="rv">Santi Vilanova</li>
+                <li class="rv">Lo Siento</li>
+                <li class="rv">Requena Office</li>
+                <li class="rv">Carlos Pareja</li>
+                <li class="rv">Misterio</li>
+                <li class="rv">Bold</li>
+                <li class="rv">Casamira</li>
+                <li class="rv">Elisava</li>
+                <li class="rv">Fuego Camina Conmigo</li>
+                <li class="rv">Carlota Marquina</li>
+                <li class="rv">Ester Dus</li>
+                <li class="rv">27 Lletres</li>
+                <li class="rv">Contrast Oficina Digital</li>
+            </ul>
+
+            <img class="duck crew__duck" src="img/patitos/patito-cresta-zoom-mini.webp" alt="" width="327" height="417" loading="lazy" aria-hidden="true">
+        </section>
+
         <!-- ============ 07 / MOMENTS QUE CONNECTEN ============ -->
         <section class="section moments paper" id="moments" aria-labelledby="moments-title">
-            <header class="section__head">
-                <p class="tag">// 07 — Moments que connecten</p>
-                <p class="folio">07 / 10</p>
-            </header>
 
             <h2 class="moments__title display" id="moments-title"><span class="rv">Moments</span> <span class="rv">que connecten.</span></h2>
 
@@ -376,10 +377,6 @@
 
         <!-- ============ 08 / SUMA-T’HI ============ -->
         <section class="section join" id="suma-thi" aria-labelledby="join-title">
-            <header class="section__head">
-                <p class="tag">// 08 — Suma-t’hi</p>
-                <p class="folio">08 / 10</p>
-            </header>
 
             <h2 class="join__title display" id="join-title">
                 <span class="rv">El teu sector.</span>
@@ -396,10 +393,6 @@
         </section>
 
         <section class="section offer" aria-labelledby="offer-title">
-            <header class="section__head">
-                <p class="tag tag--lime">// 08b — Com participar</p>
-                <p class="folio">08 / 10</p>
-            </header>
 
             <h2 class="offer__title display" id="offer-title">
                 <span class="rv">Tu què</span>
@@ -430,15 +423,11 @@
             - <section id="programa">   Programació i horaris
             - <section id="inscripcions"> Inscripcions DAY / NIGHT
             - <section id="patrocinadors"> Patrocinadors i aliances
-            Cada mòdul pot fer servir .section + .section__head + .tag + .folio per mantenir el sistema.
+            Cada mòdul pot fer servir .section i els components existents per mantenir el sistema.
         -->
 
         <!-- ============ 09 / SAVE THE DATE ============ -->
         <section class="section std" id="save-the-date" aria-labelledby="std-title">
-            <header class="section__head">
-                <p class="tag">// 09 — Pròxima edició</p>
-                <p class="folio">09 / 10</p>
-            </header>
 
             <h2 class="std__title display" id="std-title"><span class="rv">Save</span> <span class="rv">the date</span></h2>
 
@@ -467,7 +456,7 @@
         <div class="footer__bottom">
             <img class="footer__logo" src="img/logo/cic-cicles-formatius.webp" alt="CIC Cicles Formatius · Coneixement i cultura" width="700" height="406" loading="lazy">
             <p class="footer__org">Un projecte de CIC Cicles Formatius / Barcelona</p>
-            <p class="footer__folio">CIC FEST / Barcelona / 2027 <span>10 / 10</span></p>
+            <p class="footer__folio">CIC FEST / Barcelona / 2027</p>
         </div>
     </footer>
 

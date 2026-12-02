@@ -14,9 +14,6 @@
 (() => {
     'use strict';
 
-    const root = document.documentElement;
-    root.classList.add('js');
-
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
     const canHover = window.matchMedia('(hover: hover) and (pointer: fine)');
 

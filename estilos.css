@@ -6,7 +6,7 @@
    ÍNDEX
    01. Tokens
    02. Base
-   03. Components (tag, folio, strip, tape, label, frame, sticker, duck, marquee)
+   03. Components (kicker, strip, tape, label, frame, sticker, duck, marquee)
    04. Topbar / menú
    05. Seccions (hero → footer)
    06. Moviment (reveal, animacions)
@@ -46,7 +46,6 @@
 
     /* Textures */
     --noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-    --halftone-size: 7px;
 
     /* Moviment */
     --ease: cubic-bezier(.2, .75, .15, 1);
@@ -177,40 +176,19 @@ mark {
     isolation: isolate;
 }
 
-.section__head {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 16px;
-    padding-bottom: 12px;
-    margin-bottom: clamp(32px, 5vw, 64px);
-    border-bottom: var(--rule) solid currentColor;
-}
-
 .paper {
     background-color: var(--c-paper);
 }
 
 /* Etiquetes editorials */
-.tag,
-.folio,
 .kicker {
     font: 700 var(--fs-tag)/1.2 var(--f-mono);
     letter-spacing: .18em;
     text-transform: uppercase;
 }
 
-.tag--light {
-    color: var(--c-paper);
-}
-
-.tag--lime,
 .kicker--lime {
     color: var(--c-lime);
-}
-
-.folio {
-    white-space: nowrap;
 }
 
 .kicker {
@@ -248,10 +226,6 @@ mark {
     background: var(--c-yellow);
 }
 
-.tape--lime {
-    background: var(--c-lime);
-}
-
 /* Etiqueta tipus retall */
 .label {
     display: inline-block;
@@ -286,21 +260,6 @@ mark {
     left: 14px;
     bottom: -14px;
     z-index: 3;
-}
-
-/* Trama de semitons tipus fotocòpia que s'esvaeix en passar-hi */
-.frame::after,
-.collage__item::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    pointer-events: none;
-    background-image: radial-gradient(circle at center, rgba(17, 18, 17, .55) 0 1.1px, transparent 1.6px);
-    background-size: var(--halftone-size) var(--halftone-size);
-    mix-blend-mode: multiply;
-    opacity: .55;
-    transition: opacity .5s var(--ease);
 }
 
 .frame--lime {
@@ -449,11 +408,6 @@ mark {
     padding: 6px 0;
 }
 
-.menu__list a span {
-    font: 400 .62rem/1 var(--f-mono);
-    color: var(--c-grey);
-}
-
 .menu__list a::after {
     content: "";
     position: absolute;
@@ -523,17 +477,12 @@ mark {
     display: grid;
     grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
     grid-template-areas:
-        "tag    logo"
+        ".      logo"
         "title  ducks"
         "meta   claims";
     gap: 0 clamp(16px, 3vw, 48px);
     align-items: end;
     padding: clamp(24px, 4vw, 48px) var(--gutter) clamp(40px, 6vw, 72px);
-}
-
-.hero__tag {
-    grid-area: tag;
-    align-self: start;
 }
 
 .hero__title {
@@ -761,15 +710,6 @@ mark {
 .film:hover .film__poster {
     filter: grayscale(.2) contrast(1.1) brightness(.9);
     scale: 1.03;
-}
-
-.film__halftone {
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    background-image: radial-gradient(circle, rgba(17, 18, 17, .8) 0 1.3px, transparent 1.8px);
-    background-size: 6px 6px;
-    mix-blend-mode: multiply;
 }
 
 .film__soon {
@@ -1009,10 +949,6 @@ mark {
     padding-top: calc(var(--section-y) + 40px);
 }
 
-.night .section__head {
-    border-color: var(--c-lime);
-}
-
 .night__stars {
     position: absolute;
     inset: 0;
@@ -1234,6 +1170,61 @@ mark {
     rotate: -7deg;
 }
 
+/* ---------- QUI ENS HA ACOMPANYAT ---------- */
+.crew {
+    --focus: var(--c-black);
+    background: var(--c-lime);
+    color: var(--c-black);
+}
+
+.crew__title {
+    margin-bottom: clamp(40px, 6vw, 88px);
+}
+
+.crew__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    columns: 3;
+    column-gap: clamp(24px, 4vw, 64px);
+    border-top: var(--rule) solid var(--c-black);
+}
+
+.crew__list li {
+    break-inside: avoid;
+    padding: .55em 0;
+    border-bottom: 1px solid var(--c-black);
+    font: 800 clamp(1.05rem, 1.9vw, 1.7rem)/1.1 var(--f-display);
+    letter-spacing: -.01em;
+    text-transform: uppercase;
+}
+
+.crew__duck {
+    top: clamp(48px, 7vw, 110px);
+    right: var(--gutter);
+    width: clamp(90px, 11vw, 170px);
+    border: 6px solid var(--c-yellow);
+    rotate: 6deg;
+}
+
+@media (max-width: 900px) {
+    .crew__list {
+        columns: 2;
+    }
+}
+
+@media (max-width: 560px) {
+    .crew__list {
+        columns: 1;
+    }
+
+    .crew__duck {
+        top: 24px;
+        width: 76px;
+        border-width: 4px;
+    }
+}
+
 /* ---------- 07 MOMENTS ---------- */
 .moments__title {
     margin-bottom: clamp(40px, 6vw, 88px);
@@ -1295,24 +1286,11 @@ mark {
     z-index: 5;
 }
 
-.collage__duck2 {
-    right: 1%;
-    bottom: -4%;
-    width: clamp(70px, 8vw, 120px);
-    border: var(--rule) solid var(--c-black);
-    rotate: 6deg;
-}
-
 @media (hover: hover) {
     .collage__item:hover {
         rotate: 0deg;
         scale: 1.02;
         z-index: 4;
-    }
-
-    .collage__item:hover::after,
-    .frame:hover::after {
-        opacity: 0;
     }
 }
 
@@ -1382,10 +1360,6 @@ mark {
     --focus: var(--c-yellow);
     background: var(--c-black);
     color: var(--c-paper);
-}
-
-.offer .section__head {
-    border-color: var(--c-paper);
 }
 
 .offer__title {
@@ -1690,12 +1664,6 @@ mark {
 }
 
 /* 07. RESPONSIVE ========================================================== */
-@media (max-width: 1080px) {
-    .menu__list a span {
-        display: none;
-    }
-}
-
 @media (max-width: 900px) {
     :root {
         --topbar-h: 54px;
@@ -1786,11 +1754,6 @@ mark {
         letter-spacing: -.02em;
     }
 
-    .menu__list a span {
-        display: inline;
-        font-size: .75rem;
-    }
-
     .menu__list a::after {
         display: none;
     }
@@ -1809,7 +1772,6 @@ mark {
     .hero__inner {
         grid-template-columns: minmax(0, 1fr);
         grid-template-areas:
-            "tag"
             "title"
             "ducks"
             "claims"
@@ -1951,10 +1913,6 @@ mark {
         width: clamp(90px, 24vw, 150px);
     }
 
-    .collage__duck2 {
-        bottom: 3%;
-    }
-
     /* Suma-t'hi */
     .why__row {
         grid-template-columns: 3rem minmax(0, 1fr);
@@ -1992,6 +1950,16 @@ mark {
     }
 }
 
+@media (min-width: 561px) and (max-width: 900px) {
+    .hero__ducks {
+        margin-top: -34vw;
+    }
+
+    .duck--hero-main {
+        width: 52%;
+    }
+}
+
 @media (max-width: 560px) {
     .hero__title {
         font-size: clamp(4.6rem, 27vw, 9rem);
@@ -2021,8 +1989,13 @@ mark {
         width: 84px;
     }
 
+    .stats,
+    .crew {
+        padding-top: calc(var(--section-y) + 48px);
+    }
+
     .stats__duck {
-        top: calc(var(--section-y) - 28px);
+        top: 28px;
         width: 84px;
     }
 
@@ -2044,10 +2017,6 @@ mark {
 
     .poster > .label {
         font-size: .62rem;
-    }
-
-    .section__head .folio {
-        display: none;
     }
 }
 
